@@ -24,8 +24,74 @@
         </nav>
     </header>
     <main>
-       
+       <h1>Kassa</h1>
+        <form>
+            <section>
+                <h2>Din beställning</h2>
+                <div>
+                    <p>Din varukorg är tom.</p>
+                </div>
+                <div>
+                    <p><strong>Totalt: 0 kr</strong></p>
+                </div>
+            </section>
+            <section>
+                <h2>Kontaktuppgifter</h2>
+                <label for="full-name">För och efternamn</label>
+                <input type="text" name="fullName" id="full-name"
+                    placeholder="Förnamn Efternamn">
+                <label for="email">E-postadress</label>
+                <input type="email" name="email" id="email"
+                    placeholder="exempel@mail.com">
+                <label for="phone">Telefonnummer</label>
+                <input type="tel" name="phone" id="phone"
+                    placeholder="123 456 78 90">
+            </section>
+            <section>
+                <h2>Leveransuppgifter</h2>
+                <label for="address">Adress</label>
+                <input type="text" name="address" id="address"
+                    placeholder="västeråsgatan 3">
+                <label for="postal-code">Postnummer</label>
+                <input type="text" name="postalCode" id="postal-code"
+                    placeholder="123 45">
+                <label for="city">Ort</label>
+                <input type="text" name="city" id="city"
+                    placeholder="Västerås">
+
+                <h3>Leveransmetod</h3>
+                <input type="radio" name="delivery" value="home" id="home-delivery">
+                <label for="home-delivery">Hemleverans</label>
+
+                <input type="radio" name="delivery" value="pickup" id="pickup-point">
+                <label for="pickup-point">Hämta hos ombud</label>
+            </section>
+
+            <section>
+                <h2>Betalningsmetod</h2>
+                <input type="radio" name="payment" value="card" id="card">
+                <label for="card">Kortbetalning</label>
+                <input type="radio" name="payment" value="swish" id="swish">
+                <label for="swish">Swish</label>
+                <input type="radio" name="payment" value="invoice" id="invoice">
+                <label for="invoice">Faktura</label>
+            </section>
+            <section>
+                <input type="checkbox" name="terms" id="terms">
+                <label for="terms">Jag godkänner köpvillkoren.</label>
+
+                <button type="submit">Slutför köp</button>
+            </section>
+        </form>
     </main>
-    <footer></footer>
+    <footer>
+          <img src="images/vanta.svg" alt="Vanta logo">
+        <h3>Adress:</h3>
+        <p>parfymvägen 24</p>
+        <p>123 45</p>
+        <h3>Kontakt:</h3>
+        <p>vanta@parfym.se</p>
+        <p>123-456-78-90</p>
+    </footer>
 </body>
 </html>
