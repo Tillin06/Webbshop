@@ -1,0 +1,15 @@
+body {
+    background-color: #FFF9EF;
+    margin: 0;
+}
+header {
+    background-color:#160F0C ;
+    color: #FFF9EF;
+}
+footer {
+    background-color: #160F0C;
+    color: #FFF9EF;
+}
+footer p {
+    margin-bottom: 0;
+}
