@@ -234,6 +234,41 @@ picture img {
     margin-bottom: 0;
     margin-top: 1%;
 }
+
+/*DAMPRODUKT*/
+.damProdukt h1 {
+    font-weight: 600;
+    font-size: 32px;
+    text-align: center;
+}
+.damProdukt article {
+    width: 70%;
+    text-align: center;
+    background-color: #FAE9CE;
+    margin: 15%;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+.damProdukt article button {
+    background-color: #493622;
+    color: white;
+    border: none;
+    padding: 3% 10% 3% 10%;
+    border-radius: 10px;
+    margin-bottom: 5%;
+    margin-top: 5%;
+    font-family: "Crimson Text", serif;
+}
+.damProdukt article p {
+    margin: 0;
+    font-style: italic;
+    font-size: 15px;
+}
+.damProdukt article h3 {
+    font-weight: 600;
+    font-size: 20px;
+    margin-bottom: 0;
+    margin-top: 1%;
+}
 /*TYPSNITT*/
 .crimson-text-regular {
   font-family: "Crimson Text", serif;
