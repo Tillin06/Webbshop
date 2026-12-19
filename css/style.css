@@ -2,15 +2,21 @@ body {
     background-color: #FFF9EF;
     margin: 0;
     padding: 0;
+    font-size: 20px;
+    font-family: "Crimson Text", serif;
 }
 header {
     background-color:#160F0C ;
     color: #FFF9EF;
     width: 100%;
-    display: block;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
     box-sizing: border-box;
     margin: 0;
     padding: 0;
+    gap: 10%;
+    position: relative;
 }
 header img {
     display: block;
@@ -20,6 +26,7 @@ header nav {
     align-items: center;
     background-color: #160F0C;
     width: 100%;
+    gap: 2%;
     box-sizing: border-box;
 }
 header nav ul {
@@ -31,14 +38,64 @@ header nav ul {
     flex-wrap: wrap;
     min-width: 0;
 }
+#icon {
+    display: flex;
+    flex-direction: row;
+    gap: 20%;
+}
+#icon img {
+    height: auto;
+}
+.menu-btn {
+    display: block;
+    background: none;
+    border: none;
+    color: #FFF9EF;
+    cursor: pointer;
+    font-size: 30px;
+}
+.menu {
+    display: none;
+    flex-direction: column;
+    width: 220px;
+    position: absolute;
+    top: 100%;
+    right: 0;
+    background-color: #160f0cc3;
+    padding: 2%;
+    margin: 0;
+    gap: 2%;
+    z-index: 10;
+    box-sizing: border-box;
+}
+.menu a {
+    color: #FFF9EF;
+    text-decoration: none;
+}
+
+.menu.open {
+    display: flex;
+    flex-direction: column;
+    border: solid #160F0C 2px;
+}
 footer {
     background-color: #160F0C;
     color: #FFF9EF;
+    text-align: center;
+    padding: 5%;
 }
-footer img {
-    width: 120px;
+footer > img {
+    width: 220px;
     max-width: 100%;
     height: auto;
+    margin: 0 auto;
+}
+.footer-info {
+    display: flex;
+    justify-content: center;
+    gap: 20%;
+    text-align: left;
+    width: 100%;
 }
 footer p {
     margin-bottom: 0;
@@ -51,6 +108,129 @@ picture img {
     height:auto;
 }
 .logo {
-    width: 120px;
+    width: 50%;
     height: auto;
+}
+
+/*HERO*/
+.hero {
+    position: relative;
+}
+.hero::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background-color: #d9d9d96c;
+}
+.hero picture img {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+.hero h1, .hero p, .hero a {
+    position: absolute;
+    color:#000000;
+    text-align: center;
+    width: 90%;
+    padding: 0;
+    margin: 0;
+    z-index: 1;
+    transform: none;
+    left: 2%;
+}
+.hero h1 {
+    top: 20%;
+    font-size: 36px;
+    font-style: italic;
+}
+.hero p {
+    top: 50%;
+    font-size: 24px;
+}
+.hero a {
+    top: 80%;
+    font-size: 20px;
+    text-decoration: none;
+    border: solid #000000 1px;
+    border-radius: 10px;
+    padding: 1px 1px;
+}
+/*PARFYM*/
+.parfymer {
+    display: flex;
+    gap: 20px;
+    flex-direction: column;
+    margin: 2%;
+    margin-top: 10%;
+    margin-bottom: 20%;
+}
+.parfymer article {
+    flex: 1;
+    min-width: 0;
+    background-color: #FAE9CE;
+    border: solid black 1px;
+    border-radius: 5px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2)
+}
+.parfymer article > div {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+.parfymer picture {
+    width: 40%;
+    flex-shrink: 0;
+}
+.parfymtext {
+    display: flex;
+    flex-direction: column;
+}
+.parfymer picture img {
+    width: 100%;
+    height: auto;
+    display: block
+}
+.parfymer a {
+    text-decoration: none;
+    color: black;
+    font-style: italic;
+}
+.parfymer h2 {
+    font-size: 20px;
+}
+/*TYPSNITT*/
+.crimson-text-regular {
+  font-family: "Crimson Text", serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.crimson-text-semibold {
+  font-family: "Crimson Text", serif;
+  font-weight: 600;
+  font-style: normal;
+}
+
+.crimson-text-bold {
+  font-family: "Crimson Text", serif;
+  font-weight: 700;
+  font-style: normal;
+}
+
+.crimson-text-regular-italic {
+  font-family: "Crimson Text", serif;
+  font-weight: 400;
+  font-style: italic;
+}
+
+.crimson-text-semibold-italic {
+  font-family: "Crimson Text", serif;
+  font-weight: 600;
+  font-style: italic;
+}
+
+.crimson-text-bold-italic {
+  font-family: "Crimson Text", serif;
+  font-weight: 700;
+  font-style: italic;
 }
