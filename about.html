@@ -5,12 +5,17 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Vanta</title>
     <link rel="stylesheet" href="css/style.css">
+    <script src="script.js" defer></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Crimson+Text:ital,wght@0,400;0,600;0,700;1,400;1,600;1,700&display=swap" rel="stylesheet">
 </head>
 <body>
     <header>
-        <img src="images/vanta.svg" alt="Vanta logo">
+        <img class="logo" src="images/vanta.svg" alt="Vanta logo">
         <nav>
-            <ul>
+            <button class="menu-btn">☰</button>
+            <ul class="menu">
                 <li><a href="index.html">Hem</a></li>
                 <li><a href="dam.html">Damparfym</a></li>
                 <li><a href="herr.html">Herrparfym</a></li>
@@ -25,30 +30,44 @@
     </header>
     <main>
        <section id="about">
+        <picture>
+            <source srcset="images/hero.webp" type="image/webp">
+            <img src="images/hero.png" alt="">
+        </picture>
         <h1>Om företaget</h1>
-        <p>Vi erbjuder exklusiva parfymer till mer förmånliga priser. 
+        <p>Vi erbjuder exklusiva parfymer till billigare priser. 
             Vår idé är att göra exklusiva dofter mer tillgängliga för alla, utan att behöva betala 
             överpriser. Vi vill att alla ska kunna hitta en doft som passar deras personlighet, stil och 
-            smak. <br> I vårt sortiment finns parfymer för olika tillfällen och preferenser. 
+            smak.</p> 
+            <p>I vårt sortiment finns parfymer för olika tillfällen och preferenser. 
             Vårt mål är att kombinera en exklusiv känsla med en prisvärd och inspirerande 
             shoppingupplevelse.</p>
        </section>
        <section id="mig">
         <h2>Om mig</h2>
-        <p>Jag heter Tilda Öström Linde och studerar webbutveckling på Mitt universitetet. Denna hemsida
-            är en del av ett projekt för kursen "Grafisk teknik för webb". Jag är 20 år gammal och bor i 
-            Västerås.
+        <p>Jag heter Tilda Öström Linde och studerar webbutveckling på Mitt universitetet. Jag är 20 år gammal och bor i 
+            Västerås. Denna hemsida är en del av ett projekt för kursen "Grafisk teknik för webb". 
         </p>
+        <picture>
+            <source srcset="images/portrait.webp" type="image/webp">
+            <img src="images/portrait.png" alt="Tilda Öström Linde">
+        </picture>
        </section>
     </main>
     <footer>
-        <img src="images/vanta.svg" alt="Vanta logo">
+       <img src="images/vanta.svg" alt="Vanta logo">
+        <div class="footer-info">
+            <div>
         <h3>Adress:</h3>
         <p>parfymvägen 24</p>
         <p>123 45</p>
+        </div>
+        <div>
         <h3>Kontakt:</h3>
         <p>vanta@parfym.se</p>
         <p>123-456-78-90</p>
+        </div>
+        </div>
     </footer>
 </body>
 </html>
