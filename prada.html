@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vanta</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/lightbox2/2.12.0/css/lightbox.min.css">
+    <script src="script.js" defer></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/lightbox2/2.12.0/js/lightbox-plus-jquery.min.js" defer></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Crimson+Text:ital,wght@0,400;0,600;0,700;1,400;1,600;1,700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <img class="logo" src="images/vanta.svg" alt="Vanta logo">
+        <nav>
+            <button class="menu-btn">☰</button>
+            <ul class="menu">
+                <li><a href="index.html">Hem</a></li>
+                <li><a href="dam.html">Damparfym</a></li>
+                <li><a href="herr.html">Herrparfym</a></li>
+                <li><a href="alla.html">Alla parfymer</a></li>
+                <li><a href="about.html">Om företaget</a></li>
+            </ul>
+            <img src="images/search.png" alt="sök">
+            <a href="checkout.html" aria-label="kassa">
+                <img src="images/bag.png" alt="kassa">
+            </a>
+        </nav>
+    </header>
+    <main>
+       <section class="prada">
+         <a class="back" href="dam.html">← Tillbaka</a>
+            <video controls poster="images/posterbild.webp">
+                <source src="images/reklamwebm.webm" type="video/webm">
+                <source src="images/reklammp4.mp4" type="video/mp4">
+                Din webbläsare stöder inte video.
+            </video>
+            <article class="bilder">
+            <a href="images/pradaFrilagd.webp" data-lightbox="pradaparfym" data-title="Prada">
+            <picture>
+                <source srcset="images/pradaFrilagd.webp" type="image/webp">
+                <img src="images/pradaFrilagd.png" alt="prada">
+            </picture>
+            </a>
+              <a href="images/prada.webp" data-lightbox="pradaparfym" data-title="Prada">
+            <picture>
+                <source srcset="images/prada.webp" type="image/webp">
+                <img src="images/prada.png" alt="prada">
+            </picture>
+            </a>
+        </article>
+        <div class="information">
+            <h1>Prada</h1>
+            <p>Paradoxe Intense Eau de Parfum</p>
+            <p>499kr</p>
+            <button>Lägg i varukorg</button>
+        </div>
+        <div class="informationText">
+            <p>Prada Paradoxe från Prada är en Orientalisk blommig doft för kvinnor. 
+            Prada Paradoxe lanserades 2022.Toppnoterna är Päron, Mandarin och Bergamott; 
+            hjärtnoterna är Apelsinblomma, Neroliessens, Neroli och Jasmin Sambac; basnoterna är Vanilj, 
+            Bärnsten, Musk och Bensoin.
+            </p>
+        </div>
+        </section>
+    </main>
+    <footer>
+        <img src="images/vanta.svg" alt="Vanta logo">
+        <div class="footer-info">
+            <div>
+        <h3>Adress:</h3>
+        <p>parfymvägen 24</p>
+        <p>123 45</p>
+        </div>
+        <div>
+        <h3>Kontakt:</h3>
+        <p>vanta@parfym.se</p>
+        <p>123-456-78-90</p>
+        </div>
+        </div>
+    </footer>
+</body>
+</html>

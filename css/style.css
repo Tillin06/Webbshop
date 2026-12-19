@@ -400,6 +400,84 @@ form input:focus {
     font-size: 15px;
 }
 
+/*PRODUKTSIDOR*/
+
+video {
+    max-width: 100%;
+    height:auto;
+}
+.back {
+    text-decoration: none;
+    color: black;
+    background-color: #c9bfb5;
+    border-radius: 10px;
+    border: solid #160F0C 1px;
+}
+.prada {
+    text-align: center;
+}
+.prada h1 {
+    font-style: italic;
+}
+.prada .back {
+    display: block;
+    text-align: left;
+    margin: 2% 5%;
+    width: fit-content;
+    font-size: 16px;
+}
+.bilder {
+    display: flex;
+    flex-direction: row;
+    gap: 2%;
+    width: 100%;
+    box-sizing: border-box;
+    margin: 0;
+    
+}
+.bilder picture {
+    flex: 1;
+    min-width: 0;
+    display: flex;
+    justify-content: center;
+    gap: 1%;
+}
+.bilder img {
+    width: 50%;
+    height: auto;
+    display: block;
+}
+
+.bilder a {
+    flex: 1;
+    min-width: 0;
+}
+.information p {
+    margin: 0;
+    font-style: italic;
+}
+.information button {
+    font-family: "Crimson Text", serif;
+    background-color: #493622 ;
+    border: none;
+    border-radius: 10px;
+    color: white;
+    padding: 1% 3% 1% 3%;
+    margin-bottom: 5%;
+    margin-top: 5%;
+    font-size: 16px;
+}
+.information h1 {
+    margin-bottom: 5%;
+    border-top: solid #160F0C 1px
+}
+.informationText {
+    background-color: #FAE9CE;
+    font-size: 16px;
+    margin: 5%;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
 /*TYPSNITT*/
 .crimson-text-regular {
   font-family: "Crimson Text", serif;
@@ -436,3 +514,33 @@ form input:focus {
   font-weight: 700;
   font-style: italic;
 }
+
+@media (min-width: 768px) {
+    .menu-btn {
+        display: none;
+    }
+    .menu {
+        display: flex;
+        flex-direction: row;
+        width: auto;
+        background: none;
+        position: static;
+        padding: 0;
+        gap: 30px;
+    }
+    .menu a {
+        font-size: 20px;
+        white-space: nowrap;
+    }
+    header {
+        padding: 10px 4%;
+        gap: 2%;
+    }
+    .logo {
+        width: 40%;
+    }
+    header nav {
+        
+    }
+}
+
