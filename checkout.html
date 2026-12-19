@@ -5,12 +5,17 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Vanta</title>
     <link rel="stylesheet" href="css/style.css">
+    <script src="script.js" defer></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Crimson+Text:ital,wght@0,400;0,600;0,700;1,400;1,600;1,700&display=swap" rel="stylesheet">
 </head>
 <body>
     <header>
-        <img src="images/vanta.svg" alt="Vanta logo">
+        <img class="logo" src="images/vanta.svg" alt="Vanta logo">
         <nav>
-            <ul>
+            <button class="menu-btn">☰</button>
+            <ul class="menu">
                 <li><a href="index.html">Hem</a></li>
                 <li><a href="dam.html">Damparfym</a></li>
                 <li><a href="herr.html">Herrparfym</a></li>
@@ -24,38 +29,41 @@
         </nav>
     </header>
     <main>
+        <div class="kassa">
        <h1>Kassa</h1>
+       </div>
         <form>
-            <section>
+            <section class="order">
                 <h2>Din beställning</h2>
-                <div>
-                    <p>Din varukorg är tom.</p>
-                </div>
-                <div>
-                    <p><strong>Totalt: 0 kr</strong></p>
-                </div>
+                <p>Din varukorg är tom.</p>
+                <p><strong>Totalt: 0 kr</strong></p>
             </section>
-            <section>
+            <section class="contacts">
                 <h2>Kontaktuppgifter</h2>
                 <label for="full-name">För och efternamn</label>
                 <input type="text" name="fullName" id="full-name"
                     placeholder="Förnamn Efternamn">
+
                 <label for="email">E-postadress</label>
                 <input type="email" name="email" id="email"
                     placeholder="exempel@mail.com">
+
                 <label for="phone">Telefonnummer</label>
                 <input type="tel" name="phone" id="phone"
                     placeholder="123 456 78 90">
             </section>
-            <section>
+            <section class="delivery">
                 <h2>Leveransuppgifter</h2>
                 <label for="address">Adress</label>
+
                 <input type="text" name="address" id="address"
                     placeholder="västeråsgatan 3">
                 <label for="postal-code">Postnummer</label>
+
                 <input type="text" name="postalCode" id="postal-code"
                     placeholder="123 45">
                 <label for="city">Ort</label>
+
                 <input type="text" name="city" id="city"
                     placeholder="Västerås">
 
@@ -67,7 +75,7 @@
                 <label for="pickup-point">Hämta hos ombud</label>
             </section>
 
-            <section>
+            <section class="pay">
                 <h2>Betalningsmetod</h2>
                 <input type="radio" name="payment" value="card" id="card">
                 <label for="card">Kortbetalning</label>
@@ -76,7 +84,7 @@
                 <input type="radio" name="payment" value="invoice" id="invoice">
                 <label for="invoice">Faktura</label>
             </section>
-            <section>
+            <section class="terms">
                 <input type="checkbox" name="terms" id="terms">
                 <label for="terms">Jag godkänner köpvillkoren.</label>
 
@@ -85,13 +93,19 @@
         </form>
     </main>
     <footer>
-          <img src="images/vanta.svg" alt="Vanta logo">
+        <img src="images/vanta.svg" alt="Vanta logo">
+        <div class="footer-info">
+        <div>
         <h3>Adress:</h3>
         <p>parfymvägen 24</p>
         <p>123 45</p>
+        </div>
+        <div>
         <h3>Kontakt:</h3>
         <p>vanta@parfym.se</p>
         <p>123-456-78-90</p>
+        </div>
+        </div>
     </footer>
 </body>
 </html>

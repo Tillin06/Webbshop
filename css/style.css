@@ -328,6 +328,77 @@ picture img {
     font-size: 32px;
 }
 
+/*CHECKOUT*/
+
+.kassa {
+    text-align: center;
+    font-style: italic;
+}
+form {
+    max-width: 100%;
+    margin: 0 auto 10%;
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 15px;
+    padding: 5%;
+}
+form section {
+    background-color: #fff;
+    padding: 5%;
+    border: solid #e5ddd3 1px;
+    box-shadow: 0 3px 8px rgba(0, 0, 0, 0.08);
+}
+form .terms {
+    grid-column: auto;
+}
+form h2 {
+    color: #160F0C;
+    margin-top: 0;
+    border-bottom: 1px solid #e5ddd3;
+    padding-bottom: 5%;
+}
+form label {
+    display: block;
+    margin: 3% 0 1%;
+}
+form input [type="text"],
+form input [type="email"],
+form input [type="tel"] {
+    width: 100%;
+    padding: 5%;
+    border: solid #c9bfb5;
+    background-color: #FFF9EF;
+    font-family: inherit;
+    box-sizing: border-box;
+    font-size: 16px;
+}
+.pay input[type="radio"],
+.delivery input[type="radio"],
+.terms input[type="checkbox"] {
+    display: inline;
+}
+.delivery label:not([for="home-delivery"]):not([for="pickup-point"]) {
+    display: block;
+}
+.pay label, .delivery label, .terms label {
+    display: inline;
+    margin-right: 1%;
+    white-space: nowrap;
+}
+form input:focus {
+    outline: solid #8b7565;
+    border-color: #8b7565;
+}
+.terms button {
+    background-color: #e7e7e7;
+    border: solid #160F0C 1px;
+    color: black;
+    font-family: "Crimson Text", serif;
+    border-radius: 10px;
+    padding: 1% 5% 1% 5%;
+    margin-top: 5%;
+    font-size: 15px;
+}
 
 /*TYPSNITT*/
 .crimson-text-regular {
