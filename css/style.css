@@ -1,15 +1,56 @@
 body {
     background-color: #FFF9EF;
     margin: 0;
+    padding: 0;
 }
 header {
     background-color:#160F0C ;
     color: #FFF9EF;
+    width: 100%;
+    display: block;
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+header img {
+    display: block;
+}
+header nav {
+    display: flex;
+    align-items: center;
+    background-color: #160F0C;
+    width: 100%;
+    box-sizing: border-box;
+}
+header nav ul {
+    display: flex;
+    background-color: #160F0C;
+    margin:0;
+    padding:0;
+    list-style: none;
+    flex-wrap: wrap;
+    min-width: 0;
 }
 footer {
     background-color: #160F0C;
     color: #FFF9EF;
 }
+footer img {
+    width: 120px;
+    max-width: 100%;
+    height: auto;
+}
 footer p {
     margin-bottom: 0;
+}
+picture {
+    max-width: 100%;
+}
+picture img {
+    max-width: 100%;
+    height:auto;
+}
+.logo {
+    width: 120px;
+    height: auto;
 }
